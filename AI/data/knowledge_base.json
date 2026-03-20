@@ -1,0 +1,63 @@
+[
+  {
+    "id": "faq_take_photo",
+    "question": "How should I take a good car damage photo for scanning?",
+    "answer": "For best results: (1) Use daylight or bright lighting, (2) keep the camera parallel to the damaged area, (3) capture the full car + a close-up of the damage, (4) avoid motion blur, and (5) include the license plate area if it might be affected.",
+    "tags": ["image", "scan", "photo"]
+  },
+  {
+    "id": "faq_priority",
+    "question": "How does the prototype decide which repair is highest priority?",
+    "answer": "Priority is based on safety/road-worthiness risks (e.g., license plate damage), structural importance (e.g., bumpers/glass/headlights), and the detected damage severity (missing/broken parts are higher than scratches). You can see the priority list before shop recommendations.",
+    "tags": ["priority", "safety"]
+  },
+  {
+    "id": "faq_license_plate",
+    "question": "What should I do if my car license plate is broken?",
+    "answer": "If the license plate is broken or missing, it is typically high priority for on-road legality. The prototype will treat OCR failure as “possible plate damage” and recommend repair options for plate replacement and related lamp/mounting checks.",
+    "tags": ["license plate", "priority"]
+  },
+  {
+    "id": "faq_obd_how",
+    "question": "How do I use the OBD-II tab in this prototype?",
+    "answer": "Enter a DTC code like `P0301` into the OBD-II tab. The app then shows an explanation (problem summary), likely causes, recommended next steps, and a typical cost range. For real repair, confirm results with a professional technician.",
+    "tags": ["OBD", "usage"]
+  },
+  {
+    "id": "faq_misfire",
+    "question": "What does an engine misfire DTC usually mean?",
+    "answer": "A misfire DTC generally indicates the engine is not burning fuel properly in one or more cylinders. This can come from ignition (spark plug/coil), fuel delivery (injector), vacuum leaks, or timing issues. Continued driving can damage the catalytic converter.",
+    "tags": ["misfire", "engine"]
+  },
+  {
+    "id": "faq_catalyst",
+    "question": "What does a catalyst efficiency code mean?",
+    "answer": "Catalyst efficiency codes typically mean the car’s catalytic converter is not converting emissions as expected. Common causes include a failing catalytic converter, exhaust leaks, or incorrect fuel-air mixture. Diagnostics with O2 sensor data helps confirm the root cause.",
+    "tags": ["catalyst", "emissions"]
+  },
+  {
+    "id": "faq_o2",
+    "question": "What does an O2 sensor fault code mean?",
+    "answer": "An O2 sensor fault indicates the oxygen sensor signal is abnormal or not switching properly. Wiring/connectors, exhaust leaks near the sensor, or a failed sensor are common causes. Replacing the sensor without checking wiring/leaks can lead to repeat failures.",
+    "tags": ["O2", "oxygen", "sensor"]
+  },
+  {
+    "id": "faq_shop",
+    "question": "Why does the prototype recommend certain repair shops?",
+    "answer": "The prototype uses offline, mocked shop data with rating, distance from your selected city, and whether the shop lists relevant services (e.g., dent repair, bumper repair, OBD diagnostics). This mirrors how recommendation systems might work without calling external APIs.",
+    "tags": ["shop", "recommendation"]
+  },
+  {
+    "id": "faq_confidence",
+    "question": "What does confidence mean in the repair priority list?",
+    "answer": "Confidence represents how strongly the system believes the detected issue matches the repair item (based on detection/heuristic strength). In demo mode, confidence may be lower because it relies on visual heuristics rather than a fully trained detector.",
+    "tags": ["confidence", "priority"]
+  },
+  {
+    "id": "faq_safety",
+    "question": "Is the prototype legal advice?",
+    "answer": "No. The prototype is an educational/decision-support demo. Always follow local regulations and consult professionals for safety-critical repairs.",
+    "tags": ["safety", "legal"]
+  }
+]
+

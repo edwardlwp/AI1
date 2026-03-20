@@ -1,0 +1,24 @@
+{
+  "P0300": "Random/Multiple Cylinder Misfire Detected",
+  "P0301": "Cylinder 1 Misfire Detected",
+  "P0302": "Cylinder 2 Misfire Detected",
+  "P0303": "Cylinder 3 Misfire Detected",
+  "P0304": "Cylinder 4 Misfire Detected",
+  "P0170": "Fuel Trim Malfunction (Bank 1)",
+  "P0171": "Fuel Trim System Lean (Bank 1)",
+  "P0172": "Fuel Trim too Rich (Bank 1)",
+  "P0174": "Fuel Trim too Lean (Bank 2)",
+  "P0420": "Catalyst System Efficiency Below Threshold (Bank 1)",
+  "P0430": "Catalyst System Efficiency Below Threshold (Bank 2)",
+  "P0130": "O2 Sensor Circuit Malfunction (Bank 1 Sensor 1)",
+  "P0131": "O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)",
+  "P0132": "O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)",
+  "P0140": "O2 Sensor Circuit No Activity Detected (Bank 1 Sensor 2)",
+  "P0220": "Throttle/Petal Position Sensor/Switch B Circuit Malfunction",
+  "P0120": "Throttle Position Sensor/Switch A Circuit Malfunction",
+  "P0100": "Mass or Volume Air Flow Circuit Malfunction",
+  "P0101": "Mass or Volume Air Flow Circuit Range/Performance Problem",
+  "P0110": "IAT Circuit Malfunction",
+  "P0440": "Evaporative Emission Control System Malfunction"
+}
+

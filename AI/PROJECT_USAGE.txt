@@ -1,0 +1,125 @@
+Image Processing & Computer Vision - Visual Damage Assessment
+Prototype (Python + Streamlit, offline/mocked)
+
+------------------------------------------------------------
+1) Prerequisites
+------------------------------------------------------------
+1. Python installed (3.10+ recommended).
+2. Install dependencies with pip (see section 2).
+
+------------------------------------------------------------
+2) Install dependencies
+------------------------------------------------------------
+From the project folder:
+  c:\Users\User\Desktop\AI
+
+Run:
+  pip install -r requirements.txt
+
+Notes:
+- The app is designed to run even if ML weights are missing (it falls back to heuristic + offline mocked data).
+- For best results you can optionally download weights (section 3).
+
+------------------------------------------------------------
+3) Optional offline setup (recommended)
+------------------------------------------------------------
+This downloads larger OBD-II DTC mapping and (optionally) a damage detector checkpoint.
+
+3.1 Download OBD-II DTC mapping JSON:
+  python scripts/setup.py --download-obd-dtc
+
+3.2 Download a trained damage detector checkpoint (YOLO/segmentation):
+  python scripts/setup.py --download-damage-weights
+
+Expected output:
+- data/obd_codes.json   (bigger mapping)
+- models/damage_detector.pt  (damage-type detector)
+
+------------------------------------------------------------
+4) Optional: Train DrBimmer model (parts + damages)
+------------------------------------------------------------
+This step makes the prototype able to detect car parts (from DrBimmer) and associate detected damages to the most likely part.
+
+4.1 Place DrBimmer dataset inside your project folder:
+  c:\Users\User\Desktop\AI\data\datasets\drbimmer_car_parts_damage\
+
+And ensure the internal folders match what the script expects:
+  data/datasets/drbimmer_car_parts_damage/
+    Car parts dataset/File1/ann/*.json
+    Car parts dataset/File1/img/*
+    Car damages dataset/File1/ann/*.json
+    Car damages dataset/File1/img/*
+
+4.2 Run the training script:
+  python scripts/train_parts_damage_detector_drbimmer.py ^
+    --drbimmer-root data/datasets/drbimmer_car_parts_damage/ ^
+    --out-dataset-dir data/drbimmer_yolo_seg_merged/ ^
+    --save-best-to models/parts_damage_detector.pt
+
+Expected output:
+- data/drbimmer_yolo_seg_merged/ (YOLO training dataset conversion)
+- models/parts_damage_detector.pt (trained checkpoint)
+
+------------------------------------------------------------
+5) Run the Streamlit prototype
+------------------------------------------------------------
+Start the web app:
+  streamlit run app.py
+
+Then open the local URL Streamlit prints (in your terminal).
+
+------------------------------------------------------------
+6) How to use the app (UI)
+------------------------------------------------------------
+The sidebar is location-aware using offline mocked data:
+- Location is selected from a Malaysia city list.
+- All prices shown are labeled in MYR (Malaysia Ringgit).
+
+Tabs:
+
+6.1 "Image Scan"
+Goal: Detect damage, rank repair priority, recommend shops (mocked ratings + distance), and show official brand dealers (mocked).
+Steps:
+1) Pick input source: "Camera" (phone scan via camera_input) or "Upload".
+2) Select your location (Malaysia city).
+3) Click "Run scan".
+You will see:
+- Detected Damage list (type + severity + approximate part)
+- Priority Repairs table (High/Medium/Low + cost estimate + confidence)
+- Recommended Repair Shops (rating, address, approx distance, estimated total MYR)
+- Official Brand Dealers (mocked, and estimated total MYR)
+
+6.2 "OBD-II Reader"
+Goal: Offline DTC code interpretation + guidance + estimated costs + shop suggestions (mocked).
+Steps:
+1) Enter a code like P0301, P0171, P0420.
+2) Click "Interpret code".
+You will see:
+- DTC title and problem summary
+- Possible causes
+- Recommended actions
+- Estimated cost range (MYR)
+- Optional mocked shop recommendations
+
+6.3 "Chat Advisor"
+Goal: Offline FAQ retrieval chat (no internet).
+Steps:
+1) Type a question about damage/photo guidance, priority, shop recommendations, or OBD-II guidance.
+2) If you also ran a scan, the chat can reference the latest scan’s priority repairs.
+
+------------------------------------------------------------
+7) Implementation/accuracy notes (important for documentation)
+------------------------------------------------------------
+1) Damage detection:
+- If models/damage_detector.pt exists: uses YOLO for damage-type detection.
+- If models/damage_detector.pt is missing: uses heuristic fallback.
+2) Parts association:
+- If models/parts_damage_detector.pt exists: maps damage bounding boxes to detected parts by IoU overlap.
+- Otherwise: uses a heuristic spatial mapping to approximate the part region.
+3) Shops + dealers:
+- All shop ratings, addresses, and distances are offline mocked data (Malaysia-focused).
+
+------------------------------------------------------------
+End of usage guide
+------------------------------------------------------------
+

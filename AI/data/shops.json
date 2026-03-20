@@ -1,0 +1,113 @@
+[
+  {
+    "id": "shop_kl_001",
+    "name": "KL Auto Dent & Paint",
+    "rating": 4.6,
+    "address": "No.12, Jalan Damai, Kuala Lumpur",
+    "lat": 3.146,
+    "lon": 101.704,
+    "services": ["dent repair", "paint chip", "scratch repair", "bumper repaint", "touch-up paint"],
+    "tags": ["fast turnaround", "insurance claims", "panel beating"]
+  },
+  {
+    "id": "shop_kl_002",
+    "name": "Shah Alam Bumper Works",
+    "rating": 4.4,
+    "address": "Lot 8, Seksyen 13, Shah Alam",
+    "lat": 3.072,
+    "lon": 101.539,
+    "services": ["bumper replacement", "rear bumper repair", "front bumper repair", "scratches"],
+    "tags": ["OEM parts", "3D alignment"]
+  },
+  {
+    "id": "shop_kl_003",
+    "name": "VisionGlass Windshield Center",
+    "rating": 4.7,
+    "address": "Unit 5, Persiaran Pudu, Kuala Lumpur",
+    "lat": 3.139,
+    "lon": 101.715,
+    "services": ["windshield repair", "broken glass replacement", "glass polishing"],
+    "tags": ["certified installers", "same day service"]
+  },
+  {
+    "id": "shop_pj_001",
+    "name": "Petaling Jaya Panel Specialist",
+    "rating": 4.5,
+    "address": "14-G, Jalan SS2/64, Petaling Jaya",
+    "lat": 3.112,
+    "lon": 101.606,
+    "services": ["quarter panel repair", "door area repair", "paint matching", "scratch repair"],
+    "tags": ["spray booth", "clean finish", "excellent customer service"]
+  },
+  {
+    "id": "shop_sb_001",
+    "name": "Subang Car Body & Alignment",
+    "rating": 4.3,
+    "address": "B-18, Persiaran Subang, Subang Jaya",
+    "lat": 3.074,
+    "lon": 101.588,
+    "services": ["bumper repair", "alignment", "dent repair", "panel beating"],
+    "tags": ["wheel alignment", "pro-level service"]
+  },
+  {
+    "id": "shop_jb_001",
+    "name": "Johor Bahru FastFix Auto",
+    "rating": 4.2,
+    "address": "18, Skudai, Johor Bahru",
+    "lat": 1.527,
+    "lon": 103.672,
+    "services": ["engine diagnostic", "OBD scan", "brake check", "sensor replacement"],
+    "tags": ["uses latest scan tools", "transparent pricing"]
+  },
+  {
+    "id": "shop_pn_001",
+    "name": "GeorgeTown Auto Glass & Dent",
+    "rating": 4.6,
+    "address": "88, Lebuh Pantai, George Town",
+    "lat": 5.413,
+    "lon": 100.335,
+    "services": ["broken glass replacement", "dent repair", "scratch repair"],
+    "tags": ["warranty on workmanship", "friendly staff"]
+  },
+  {
+    "id": "shop_kl_004",
+    "name": "LicensePlate & Lamp Repair Lab",
+    "rating": 4.1,
+    "address": "M-3, Bandar Kuala Lumpur",
+    "lat": 3.160,
+    "lon": 101.706,
+    "services": ["license plate replacement", "headlight repair", "tail-light repair", "bumper mounting"],
+    "tags": ["quick parts replacement", "compliance checks"]
+  },
+  {
+    "id": "shop_pj_002",
+    "name": "CitySpeed Collision Repair",
+    "rating": 4.4,
+    "address": "No.22, Jalan Utama, Petaling Jaya",
+    "lat": 3.118,
+    "lon": 101.606,
+    "services": ["collision repair", "dent repair", "bumper replacement", "alignment"],
+    "tags": ["insurance friendly", "wheel balancing"]
+  },
+  {
+    "id": "shop_sb_002",
+    "name": "OBD Diagnostics & Tune",
+    "rating": 4.8,
+    "address": "29, Jalan SS15, Subang Jaya",
+    "lat": 3.073,
+    "lon": 101.584,
+    "services": ["engine diagnostic", "OBD scan", "sensor troubleshooting", "fuel system check"],
+    "tags": ["highest ratings", "clear reports", "good value"]
+  },
+  {
+    "id": "shop_pn_002",
+    "name": "Proton & Perodua Body Repair Hub",
+    "rating": 4.6,
+    "address": "Lot 7, Bandar Shah Alam, Selangor",
+    "lat": 3.073,
+    "lon": 101.525,
+    "services": ["scratch repair", "dent repair", "panel beating", "paint matching", "bumper repair"],
+    "tags": ["Malaysia brands", "insurance claims", "spray booth"]
+  }
+]
+

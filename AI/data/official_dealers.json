@@ -1,0 +1,129 @@
+{
+  "Toyota": [
+    {
+      "id": "dealer_to_001",
+      "name": "Toyota Official Service Center (KL North)",
+      "rating": 4.5,
+      "address": "Service Complex, Kuala Lumpur",
+      "lat": 3.155,
+      "lon": 101.705,
+      "services": ["official body repair", "bumper replacement", "paint work", "genuine parts"],
+      "tags": ["official dealer", "genuine parts", "customer service desk"]
+    },
+    {
+      "id": "dealer_to_002",
+      "name": "Toyota Official Body & Paint (Subang)",
+      "rating": 4.4,
+      "address": "Service Road, Subang Jaya",
+      "lat": 3.075,
+      "lon": 101.58,
+      "services": ["official body repair", "dent repair", "scratch repair", "genuine parts"],
+      "tags": ["official dealer", "warranty work", "customer service"]
+    }
+  ],
+  "Honda": [
+    {
+      "id": "dealer_ho_001",
+      "name": "Honda Official Service (Petaling Jaya)",
+      "rating": 4.6,
+      "address": "Lot 18, Petaling Jaya",
+      "lat": 3.112,
+      "lon": 101.61,
+      "services": ["official body repair", "collision repair", "genuine parts", "paint work"],
+      "tags": ["official dealer", "service booking"]
+    },
+    {
+      "id": "dealer_ho_002",
+      "name": "Honda Official Repair Hub (Shah Alam)",
+      "rating": 4.3,
+      "address": "Section 7, Shah Alam",
+      "lat": 3.074,
+      "lon": 101.54,
+      "services": ["official body repair", "bumper repair", "panel beating", "genuine parts"],
+      "tags": ["official dealer", "warranty service"]
+    }
+  ],
+  "Nissan": [
+    {
+      "id": "dealer_ni_001",
+      "name": "Nissan Official Service Center (Subang)",
+      "rating": 4.4,
+      "address": "Main Road, Subang Jaya",
+      "lat": 3.073,
+      "lon": 101.58,
+      "services": ["official body repair", "dent repair", "scratch repair", "genuine parts"],
+      "tags": ["official dealer", "customer service counter"]
+    },
+    {
+      "id": "dealer_ni_002",
+      "name": "Nissan Body Repair (Kuala Lumpur)",
+      "rating": 4.2,
+      "address": "Service Lane, Kuala Lumpur",
+      "lat": 3.142,
+      "lon": 101.71,
+      "services": ["official body repair", "collision repair", "paint work", "genuine parts"],
+      "tags": ["official dealer", "booking & quotation"]
+    }
+  ],
+  "BMW": [
+    {
+      "id": "dealer_bm_001",
+      "name": "BMW Authorized Workshop (KL)",
+      "rating": 4.6,
+      "address": "Authorized Service Zone, Kuala Lumpur",
+      "lat": 3.149,
+      "lon": 101.71,
+      "services": ["official body repair", "genuine parts", "paint work", "bumper replacement"],
+      "tags": ["official dealer", "genuine parts", "premium service"]
+    }
+  ],
+  "Mercedes-Benz": [
+    {
+      "id": "dealer_mb_001",
+      "name": "Mercedes-Benz Authorized Service (PJ)",
+      "rating": 4.7,
+      "address": "Authorized Service Zone, Petaling Jaya",
+      "lat": 3.118,
+      "lon": 101.61,
+      "services": ["official body repair", "genuine parts", "collision repair", "paint work"],
+      "tags": ["official dealer", "priority booking"]
+    }
+  ],
+  "Audi": [
+    {
+      "id": "dealer_au_001",
+      "name": "Audi Authorized Workshop (Shah Alam)",
+      "rating": 4.5,
+      "address": "Authorized Service Zone, Shah Alam",
+      "lat": 3.075,
+      "lon": 101.53,
+      "services": ["official body repair", "genuine parts", "dent repair", "scratch repair"],
+      "tags": ["official dealer", "genuine parts"]
+    }
+  ],
+  "Proton": [
+    {
+      "id": "dealer_pr_001",
+      "name": "Proton Certified Service & Body Repair (KL)",
+      "rating": 4.6,
+      "address": "Service Boulevard, Kuala Lumpur",
+      "lat": 3.148,
+      "lon": 101.705,
+      "services": ["official body repair", "scratch repair", "dent repair", "paint work", "genuine parts"],
+      "tags": ["official dealer", "genuine parts", "priority booking"]
+    }
+  ],
+  "Perodua": [
+    {
+      "id": "dealer_pd_001",
+      "name": "Perodua Authorized Service (PJ)",
+      "rating": 4.5,
+      "address": "Commerce Street, Petaling Jaya",
+      "lat": 3.119,
+      "lon": 101.604,
+      "services": ["official body repair", "bumper repair", "scratch repair", "panel beating", "genuine parts"],
+      "tags": ["official dealer", "service booking"]
+    }
+  ]
+}
+
